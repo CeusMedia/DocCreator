@@ -65,7 +65,7 @@ class ConsoleRunner extends CliApplication
 	 *	@param		bool			$trace			Flag: ...
 	 *	@return		void
 	 */
-	public function __construct( string $configFile = NULL, bool $verbose = FALSE, bool $trace = FALSE )
+	public function __construct( ?string $configFile = NULL, bool $verbose = FALSE, bool $trace = FALSE )
 	{
 		$this->configFile	= $configFile;
 		$this->verbose		= $verbose;

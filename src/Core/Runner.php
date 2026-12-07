@@ -53,11 +53,11 @@ class Runner
 	 *	Constructor.
 	 *	@access		public
 	 *	@param		string|NULL	$configFile		Name of Configuration File, absolute or relative
-	 *	@param		bool		$verbose		Flag: show Information
-	 *	@param		bool		$trace			Flag: show Exception Trace
+	 *	@param		bool|NULL	$verbose		Flag: show Information
+	 *	@param		bool|NULL	$trace			Flag: show Exception Trace
 	 *	@return		void
 	 */
-	public function __construct( ?string $configFile = NULL, bool $verbose = NULL, bool $trace = NULL )
+	public function __construct( ?string $configFile = NULL, ?bool $verbose = NULL, ?bool $trace = NULL )
 	{
 		$this->loadToolConfig();
 		$this->out		= new CliOutput();
@@ -174,7 +174,7 @@ class Runner
 		}*/
 	}
 
-	public function setBuilderTargetPath( string $path = NULL ): self
+	public function setBuilderTargetPath( ?string $path = NULL ): self
 	{
 		$this->configProject->setBuilderTargetPath( $path );
 		return $this;

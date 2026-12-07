@@ -353,7 +353,7 @@ class Configuration
 
 	public function getTrace(): bool
 	{
-		return (boolean) $this->getVerbose( "trace" );
+		return (bool) $this->getVerbose( "trace" );
 	}
 
 	public function getVerbose( ?string $type = NULL ): ?bool
@@ -370,7 +370,7 @@ class Configuration
 		return $value;
 	}
 
-	public function setBuilderTargetPath( string $path = NULL ): self
+	public function setBuilderTargetPath( ?string $path = NULL ): self
 	{
 //		remark( "setBuilderTargetPath: ".$path );
 		foreach( $this->data->builder as $builder ){
@@ -388,7 +388,7 @@ class Configuration
 		return $this;
 	}
 
-	public function setProjectBasePath( string $path = NULL ): self
+	public function setProjectBasePath( ?string $path = NULL ): self
 	{
 		foreach( $this->data->project as $project ){
 			$value	= (string) $project->path;

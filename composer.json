@@ -16,15 +16,15 @@
     "jabber": "cwuerker@ceusmedia.de"
   },
   "require": {
-    "php": "^8.3",
+    "php": "^8.5",
     "ext-zlib": "*",
-    "ceus-media/common": "^1.1 | 1.1.x-dev",
-    "ceus-media/php-parser": "^0.4 | 0.4.x-dev | ^0.5 | 0.5.x-dev",
-    "ceus-media/template-engine": "^0.5 | 0.5.x-dev | ^0.6 | 0.6.x-dev",
-    "ceus-media/markdown": "^0.2 | 0.2.x-dev | ^0.3 | 0.3.x-dev"
+    "ceus-media/common": "^1.2 | 1.2.x-dev",
+    "ceus-media/php-parser": "dev-master",
+    "ceus-media/template-engine": "^0.7 | 0.7.x-dev",
+    "ceus-media/markdown": "^0.3 | 0.3.x-dev"
   },
   "require-dev": {
-    "phpunit/phpunit": "^10",
+    "phpunit/phpunit": "^13.5",
     "phpstan/phpstan": "*",
     "phpstan/phpstan-strict-rules": "*",
     "php-parallel-lint/php-parallel-lint": "*",
@@ -45,7 +45,7 @@
     "dev:update-quiet": "composer update --quiet",
     "dev:phpunit": [
       "@dev:install-quiet",
-      "php vendor/bin/phpunit --configuration util/phpunit10.xml --testsuite default"
+      "php vendor/bin/phpunit --configuration util/phpunit13.xml --testsuite default"
     ],
     "dev:phpstan": [
       "@dev:install-quiet",
@@ -74,9 +74,9 @@
   },
   "scripts-descriptions": {
     "create-docs": "Create DocCreator docs using DocCreator.",
-    "dev:install": "Installs project dependencies for Development stage",
-    "dev:update": "Updates project dependencies for Development stage",
-    "dev:unit": "Run unit tests",
+    "dev:install-quiet": "Installs project dependencies for Development stage",
+    "dev:update-quiet": "Updates project dependencies for Development stage",
+    "dev:phpunit": "Run unit tests",
     "dev:phpstan": "Validate codebase with PHPStan",
     "dev:phpstan-clear": "Clear PHPStan cache",
     "dev:phpstan-save": "Store current results in ignore list",

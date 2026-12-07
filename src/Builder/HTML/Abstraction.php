@@ -76,7 +76,7 @@ abstract class Abstraction
 	 *	@param		string|NULL		$type		Data Type (class|file)
 	 *	@return		void
 	 */
-	public function __construct( Environment $env, string $type = NULL )
+	public function __construct( Environment $env, ?string $type = NULL )
 	{
 		$this->env			= $env;
 		$this->type			= $type;

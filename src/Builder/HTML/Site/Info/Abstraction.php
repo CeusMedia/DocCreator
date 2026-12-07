@@ -61,7 +61,7 @@ abstract class Abstraction extends HtmlBuilderAbstraction
 	 *	@param		array			$options	...
 	 *	@return		void
 	 */
-	public function __construct( Environment $env, string $type = NULL, array &$linkList, array $options = [] )
+	public function __construct( Environment $env, ?string $type, array &$linkList, array $options = [] )
 	{
 		parent::__construct( $env, $type );
 		$this->linkList	=& $linkList;
