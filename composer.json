@@ -19,7 +19,7 @@
     "php": "^8.5",
     "ext-zlib": "*",
     "ceus-media/common": "^1.2 | 1.2.x-dev",
-    "ceus-media/php-parser": "dev-master",
+    "ceus-media/php-parser": "0.6.* | 0.6.x-dev",
     "ceus-media/template-engine": "^0.7 | 0.7.x-dev",
     "ceus-media/markdown": "^0.3 | 0.3.x-dev"
   },
